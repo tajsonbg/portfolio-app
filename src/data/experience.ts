@@ -10,6 +10,19 @@ export const experienceContent: Record<Locale, ExperienceSectionContent> = {
     responsibilitiesLabel: "Responsibilities",
     items: [
       {
+        role: "Freelance Web Developer",
+        company: "BJ Equipment",
+        period: "2026",
+        description:
+          "Delivered a production multilingual B2B industrial website with a content-driven product catalog, inquiry forms, PDF downloads, SEO structure and a static-export deployment flow for cPanel hosting.",
+        responsibilities: [
+          "Rebuilt an outdated legacy website into a modern mobile-first product catalog experience.",
+          "Structured products, services, catalogs, company documents and navigation as editable frontend content.",
+          "Implemented multilingual-ready pages, clean routes, SEO metadata, sitemap/robots support and responsive navigation.",
+          "Built validated contact and inquiry forms with a PHP mail endpoint for shared cPanel hosting."
+        ]
+      },
+      {
         role: "Frontend / Software Developer",
         company: "Generali Serbia",
         period: "2022 — Present",
@@ -47,6 +60,19 @@ export const experienceContent: Record<Locale, ExperienceSectionContent> = {
       "Praktičan product development na aplikacijama sa puno formi i API integracija, uz ranije JavaScript iskustvo u pretvaranju dizajna u interaktivne web stranice.",
     responsibilitiesLabel: "Odgovornosti",
     items: [
+      {
+        role: "Freelance Web Developer",
+        company: "BJ Equipment",
+        period: "2026",
+        description:
+          "Isporučio produkcijski višejezični B2B industrijski website sa content-driven katalogom proizvoda, upit formama, PDF preuzimanjima, SEO strukturom i static-export deployment flow-om za cPanel hosting.",
+        responsibilities: [
+          "Obnovio zastareli legacy website u moderno mobile-first iskustvo za katalog proizvoda.",
+          "Strukturirao proizvode, usluge, kataloge, dokumente firme i navigaciju kao lako izmenjiv frontend content.",
+          "Implementirao multilingual-ready stranice, čiste rute, SEO metadata, sitemap/robots podršku i responzivnu navigaciju.",
+          "Izgradio validirane kontakt i upit forme sa PHP mail endpoint-om za shared cPanel hosting."
+        ]
+      },
       {
         role: "Frontend / Software Developer",
         company: "Generali Serbia",

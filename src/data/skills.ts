@@ -29,7 +29,7 @@ export const skillsContent: Record<
       {
         title: "Frontend",
         description: "Core tools for building modern, scalable web interfaces.",
-        skills: ["React.js", "TypeScript", "JavaScript (ES6+)", "Next.js", "HTML5", "CSS3"]
+        skills: ["React.js", "TypeScript", "JavaScript (ES6+)", "Next.js", "Next.js Static Export", "HTML5", "CSS3"]
       },
       {
         title: "UI & Styling",
@@ -39,6 +39,7 @@ export const skillsContent: Record<
           "Tailwind CSS",
           "shadcn/ui",
           "Responsive Design",
+          "Responsive UI/UX Redesign",
           "Component Architecture",
           "Clean UI Architecture"
         ]
@@ -46,17 +47,36 @@ export const skillsContent: Record<
       {
         title: "State & Data",
         description: "Predictable client state, server data and API-driven product screens.",
-        skills: ["Zustand", "Redux", "TanStack Query / React Query", "Axios", "REST APIs", "tRPC"]
+        skills: [
+          "Zustand",
+          "Redux",
+          "TanStack Query / React Query",
+          "Axios",
+          "REST APIs",
+          "tRPC",
+          "Content-driven Frontend Architecture"
+        ]
       },
       {
         title: "Forms & Validation",
         description: "Complex business forms, multi-step flows and conditional validation.",
-        skills: ["React Hook Form", "Formik", "Zod", "Yup", "Multi-step Forms", "Conditional Validation"]
+        skills: ["React Hook Form", "Formik", "Zod", "Yup", "Email Forms", "Multi-step Forms", "Conditional Validation"]
       },
       {
         title: "Backend & Auth",
         description: "Enough fullstack context to integrate, debug and communicate across the stack.",
-        skills: ["Node.js", "Express.js", "SQL", "PostgreSQL", "MongoDB", "Firebase", "Auth0", "JWT", "C# basics"]
+        skills: [
+          "Node.js",
+          "Express.js",
+          "PHP Mail Endpoints",
+          "SQL",
+          "PostgreSQL",
+          "MongoDB",
+          "Firebase",
+          "Auth0",
+          "JWT",
+          "C# basics"
+        ]
       },
       {
         title: "Tooling & Delivery",
@@ -69,6 +89,10 @@ export const skillsContent: Record<
           "Webpack",
           "ESLint",
           "CI/CD basics",
+          "cPanel Deployment",
+          "SEO-focused B2B Websites",
+          "Sitemap / Robots",
+          "Multilingual Website Architecture",
           "Unit Testing",
           "Agile/Scrum",
           "Performance Optimization"
@@ -85,7 +109,7 @@ export const skillsContent: Record<
       {
         title: "Frontend",
         description: "Osnovni alati za moderne i skalabilne web interfejse.",
-        skills: ["React.js", "TypeScript", "JavaScript (ES6+)", "Next.js", "HTML5", "CSS3"]
+        skills: ["React.js", "TypeScript", "JavaScript (ES6+)", "Next.js", "Next.js Static Export", "HTML5", "CSS3"]
       },
       {
         title: "UI & Styling",
@@ -95,6 +119,7 @@ export const skillsContent: Record<
           "Tailwind CSS",
           "shadcn/ui",
           "Responzivan dizajn",
+          "Responsive UI/UX redesign",
           "Arhitektura komponenti",
           "Čista UI arhitektura"
         ]
@@ -102,17 +127,36 @@ export const skillsContent: Record<
       {
         title: "State & Data",
         description: "Predvidljiv client state, server podaci i API-driven produkt ekrani.",
-        skills: ["Zustand", "Redux", "TanStack Query / React Query", "Axios", "REST API-ji", "tRPC"]
+        skills: [
+          "Zustand",
+          "Redux",
+          "TanStack Query / React Query",
+          "Axios",
+          "REST API-ji",
+          "tRPC",
+          "Content-driven frontend arhitektura"
+        ]
       },
       {
         title: "Forms & Validation",
         description: "Kompleksne poslovne forme, multi-step tokovi i uslovna validacija.",
-        skills: ["React Hook Form", "Formik", "Zod", "Yup", "Multi-step forme", "Uslovna validacija"]
+        skills: ["React Hook Form", "Formik", "Zod", "Yup", "Email forme", "Multi-step forme", "Uslovna validacija"]
       },
       {
         title: "Backend & Auth",
         description: "Dovoljno fullstack konteksta za integraciju, debug i jasnu komunikaciju sa backendom.",
-        skills: ["Node.js", "Express.js", "SQL", "PostgreSQL", "MongoDB", "Firebase", "Auth0", "JWT", "C# osnove"]
+        skills: [
+          "Node.js",
+          "Express.js",
+          "PHP mail endpoint-i",
+          "SQL",
+          "PostgreSQL",
+          "MongoDB",
+          "Firebase",
+          "Auth0",
+          "JWT",
+          "C# osnove"
+        ]
       },
       {
         title: "Tooling & Delivery",
@@ -125,6 +169,10 @@ export const skillsContent: Record<
           "Webpack",
           "ESLint",
           "CI/CD osnove",
+          "cPanel deployment",
+          "SEO-focused B2B website-i",
+          "Sitemap / Robots",
+          "Multilingual website arhitektura",
           "Unit Testing",
           "Agile/Scrum",
           "Performance Optimization"

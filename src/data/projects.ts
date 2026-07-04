@@ -12,6 +12,45 @@ export const projectsContent: Record<Locale, ProjectsSectionContent> = {
     contributionsLabel: "What I delivered",
     items: [
       {
+        title: "BJ Equipment B2B Website",
+        type: "B2B Industrial Website",
+        description:
+          "Production-ready multilingual website for a Serbian industrial B2B company, rebuilt from an outdated legacy site into a modern mobile-first product catalog and inquiry experience with product pages, PDF downloads, company documents, maps and email forms.",
+        image: {
+          src: "/images/projects/bj-equipment-home.png",
+          alt: "BJ Equipment B2B website landing page preview",
+          width: 1440,
+          height: 1000
+        },
+        technologies: [
+          "Next.js App Router",
+          "TypeScript",
+          "Tailwind CSS",
+          "shadcn/ui",
+          "React Hook Form",
+          "Zod",
+          "Static Export",
+          "PHP",
+          "cPanel",
+          "SEO",
+          "Responsive Design"
+        ],
+        keyContributions: [
+          "Rebuilt an old Flash-era/static website into a modern, responsive B2B website for an industrial company.",
+          "Created a content-driven structure for company data, navigation, products, services, catalogs and documents.",
+          "Implemented multilingual-ready pages for Serbian, English, Macedonian and German.",
+          "Built product category pages, product detail routes, catalog downloads and company document downloads.",
+          "Added contact and inquiry forms with React Hook Form and Zod validation.",
+          "Prepared a PHP mail endpoint for cPanel hosting so static export can still send form submissions by email.",
+          "Added SEO metadata, clean routes, sitemap/robots support and accessible mobile-first navigation.",
+          "Optimized local image assets, product card visuals, PDF catalog structure and deployment flow for shared hosting."
+        ],
+        link: {
+          label: "View app",
+          href: "https://www.bjequipment.rs/sr/"
+        }
+      },
+      {
         title: "Travel Insurance Platform",
         type: "Customer-Facing Insurance Application",
         description:
@@ -131,6 +170,45 @@ export const projectsContent: Record<Locale, ProjectsSectionContent> = {
       "Projekti fokusirani na produkcijski UI, kompleksan unos podataka, validaciju, API integracije i jasne korisničke tokove.",
     contributionsLabel: "Šta sam isporučio",
     items: [
+      {
+        title: "BJ Equipment B2B Website",
+        type: "B2B industrijski website",
+        description:
+          "Produkcijski višejezični website za srpsku industrijsku B2B kompaniju, obnovljen iz zastarelog legacy sajta u moderan mobile-first katalog proizvoda i inquiry iskustvo sa stranicama proizvoda, PDF preuzimanjima, dokumentima firme, mapama i email formama.",
+        image: {
+          src: "/images/projects/bj-equipment-home.png",
+          alt: "Pregled landing stranice BJ Equipment B2B website-a",
+          width: 1440,
+          height: 1000
+        },
+        technologies: [
+          "Next.js App Router",
+          "TypeScript",
+          "Tailwind CSS",
+          "shadcn/ui",
+          "React Hook Form",
+          "Zod",
+          "Static Export",
+          "PHP",
+          "cPanel",
+          "SEO",
+          "Responzivan dizajn"
+        ],
+        keyContributions: [
+          "Obnovio stari Flash-era/static website u moderan, responzivan B2B website za industrijsku kompaniju.",
+          "Postavio content-driven strukturu za podatke firme, navigaciju, proizvode, usluge, kataloge i dokumente.",
+          "Implementirao multilingual-ready stranice za srpski, engleski, makedonski i nemački jezik.",
+          "Izgradio stranice kategorija proizvoda, product detail rute, preuzimanje kataloga i preuzimanje dokumenata firme.",
+          "Dodao kontakt i upit forme sa React Hook Form i Zod validacijom.",
+          "Pripremio PHP mail endpoint za cPanel hosting kako bi static export i dalje mogao da šalje email upite.",
+          "Dodao SEO metadata, čiste rute, sitemap/robots podršku i pristupačnu mobile-first navigaciju.",
+          "Optimizovao lokalne slike, vizuale product kartica, strukturu PDF kataloga i deployment flow za shared hosting."
+        ],
+        link: {
+          label: "Pogledaj aplikaciju",
+          href: "https://www.bjequipment.rs/sr/"
+        }
+      },
       {
         title: "Travel Insurance Platform",
         type: "Korisnička insurance aplikacija",
